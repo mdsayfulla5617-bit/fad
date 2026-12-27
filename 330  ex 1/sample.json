@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "email": "student1@example.com",
+    "address": {
+      "city": "Hyderabad"
+    }
+  },
+  {
+    "id": 2,
+    "email": "student2@example.com",
+    "address": {
+      "city": "Warangal"
+    }
+  },
+  {
+    "id": 3,
+    "email": "student3@example.com",
+    "address": {
+      "city": "Vijayawada"
+    }
+  },
+  {
+    "id": 4,
+    "email": "student4@example.com",
+    "address": {
+      "city": "Guntur"
+    }
+  },
+  {
+    "id": 5,
+    "email": "student5@example.com",
+    "address": {
+      "city": "Nizamabad"
+    }
+  },
+  {
+    "id": 6,
+    "email": "student6@example.com",
+    "address": {
+      "city": "Karimnagar"
+    }
+  },
+  {
+    "id": 7,
+    "email": "student7@example.com",
+    "address": {
+      "city": "Tirupati"
+    }
+  },
+  {
+    "id": 8,
+    "email": "student8@example.com",
+    "address": {
+      "city": "Vizag"
+    }
+  }
+]

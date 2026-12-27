@@ -1,0 +1,114 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav",
+        "marks": {
+            "maths": 88,
+            "science": 92,
+            "english": 79
+        },
+        "total": 259,
+        "percentage": 86.33,
+        "grade": "A",
+        "email": "Sincere@april.biz",
+        "city": "Gwenborough"
+    },
+    {
+        "id": 2,
+        "name": "Diya",
+        "marks": {
+            "maths": 95,
+            "science": 89,
+            "english": 93
+        },
+        "total": 277,
+        "percentage": 92.33,
+        "grade": "A+",
+        "email": "Shanna@melissa.tv",
+        "city": "Wisokyburgh"
+    },
+    {
+        "id": 3,
+        "name": "Rohan",
+        "marks": {
+            "maths": 67,
+            "science": 72,
+            "english": 58
+        },
+        "total": 197,
+        "percentage": 65.67,
+        "grade": "C",
+        "email": "Nathan@yesenia.net",
+        "city": "McKenziehaven"
+    },
+    {
+        "id": 4,
+        "name": "Sneha",
+        "marks": {
+            "maths": 78,
+            "science": 81,
+            "english": 85
+        },
+        "total": 244,
+        "percentage": 81.33,
+        "grade": "A",
+        "email": "Julianne.OConner@kory.org",
+        "city": "South Elvis"
+    },
+    {
+        "id": 5,
+        "name": "Kiran",
+        "marks": {
+            "maths": 45,
+            "science": 52,
+            "english": 49
+        },
+        "total": 146,
+        "percentage": 48.67,
+        "grade": "D",
+        "email": "Lucio_Hettinger@annie.ca",
+        "city": "Roscoeview"
+    },
+    {
+        "id": 6,
+        "name": "Meera",
+        "marks": {
+            "maths": 91,
+            "science": 94,
+            "english": 88
+        },
+        "total": 273,
+        "percentage": 91.0,
+        "grade": "A+",
+        "email": "Karley_Dach@jasper.info",
+        "city": "South Christy"
+    },
+    {
+        "id": 7,
+        "name": "Arjun",
+        "marks": {
+            "maths": 33,
+            "science": 41,
+            "english": 28
+        },
+        "total": 102,
+        "percentage": 34.0,
+        "grade": "F",
+        "email": "Telly.Hoeger@billy.biz",
+        "city": "Howemouth"
+    },
+    {
+        "id": 8,
+        "name": "Priya",
+        "marks": {
+            "maths": 72,
+            "science": 65,
+            "english": 70
+        },
+        "total": 207,
+        "percentage": 69.0,
+        "grade": "C",
+        "email": "Sherwood@rosamond.me",
+        "city": "Aliyaview"
+    }
+]
